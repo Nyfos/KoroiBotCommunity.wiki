@@ -1,3 +1,5 @@
+# Bienvenue sur le Wiki officiel de KoroïMod et Mahoku!
+
 ## Introduction
 
 Ce Wiki répertorie l'entièreté de la documentation pour KoroïMod et Mahoku, entièrement fournie par la communauté.
