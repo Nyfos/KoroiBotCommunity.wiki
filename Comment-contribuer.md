@@ -21,7 +21,7 @@ Pour commencer, la première chose que vous pouvez faire est de rechercher une p
 * Ajoutez toutes les informations que vous séparez qui pourraient être bénéfiques pour les lecteurs.
   * Si quelque chose ne semble pas tout à fait correct, n'hésitez pas à l'améliorer.
 * Trouvez et documentez la version précise dans laquelle une fonctionnalité donnée a été modifiée.
-* Suivez le [**guide de style**](https://github.com/Nyfos/KoroiBotCommunity/wiki/Guide_de_style), qui est la façon d'ordonner les articles.
+* Suivez le [**guide de style**](https://github.com/Nyfos/KoroiBotCommunity/wiki/Guide-de-style), qui est la façon d'ordonner les articles.
 
 ## Améliorer le contenu
 Si vous souhaitez améliorer n'importe quel aspect d'une page qui existe déjà, lisez-la davantage et analysez son contenu. Les pages peuvent être très compliquées à organiser, mais elles peuvent s'améliorer avec un peu de pratique. Vous pourriez la considérer comme suit :
