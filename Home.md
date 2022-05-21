@@ -7,4 +7,4 @@ Tout le monde est autorisé à modifier le wiki, n'hésitez donc pas à ajouter 
 
 Si vous des questions, ou si vous souhaitez simplement discuter avec la communauté, n'hésitez pas à rejoindre notre serveur Discord: https://discord.gg/q6eMWS2
 
-[![Serveur Discord](https://ptb.discord.com/api/guilds/616371260569681930/widget.png?style=banner4* * )](https://discord.gg/q6eMWS2)
+[![Serveur Discord](https://ptb.discord.com/api/guilds/616371260569681930/widget.png?style=banner4)](https://discord.gg/q6eMWS2)
