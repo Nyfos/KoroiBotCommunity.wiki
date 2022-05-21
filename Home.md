@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki officiel de KoroïMod et Mahoku!
+# Bienvenue sur le wiki officiel de KoroïMod et Mahoku! 👋🏽
 
 ## Introduction
 
